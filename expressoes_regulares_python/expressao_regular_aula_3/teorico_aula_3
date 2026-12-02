@@ -1,0 +1,12 @@
+Quantificadores
+
+* = 0 ou muitos N vezes
++ = 1 ou muitos N vezes
+? = 0 ou 1 vezes
+{} = qualquer quantidade de vezes ou minimo e maximo vezes de repetição
+
+
+Um quantificador sempre aplicará a coisa a esquerda dele.
+ex: jo+ão - sinal 1 ou muitos pega no caractere a esquerda 'o'
+
+quando tem grupo o quantificador é aplicado a todos os membros (blimbillllalala)+

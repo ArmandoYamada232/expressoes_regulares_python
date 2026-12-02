@@ -1,0 +1,5 @@
+^: ele indica que a expressão regular começa com determinado caracter
+$: ele indica que a expressão regular termina com determinado caracter
+
+[^a-z] dentro de um conjunto significa uma negação de não pode ser nem entra A nem Z
+negação ela encontra qualquer coisa fora a coisa que eu neguei

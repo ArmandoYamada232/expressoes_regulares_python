@@ -1,0 +1,8 @@
+findall - encontra todas as ocorrencias da expressão do padrão que eu quero encontrar dentro do texto
+
+search - encontra a ocorrencia e retorna em qual indice e retornar um objeto match
+pode ser usado para saber se encontrou onde foi
+
+sub - substituir alguma coisa dentro do texto
+
+compile - compilar expressões regulares e reutilizar expressões regulares

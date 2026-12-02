@@ -1,0 +1,15 @@
+meta caracteres: . ^ $ * + ? { } [ ] \ | ( )
+
+| = ou
+
+. = qualquer caractere(padrão ele não seleciona quebra de linha)
+
+[] = conjunto de caracteres(evita a repetição de caracteres quando for buscar
+ex: procurar João com J maiúsculo e minúsculo [Jj]
+
+pode utilizar o [] para fazer um range entre uma letra e ou outra
+[a-zA-Z0-9]
+
+FLAGS - Mudam os comportamentos dos meta caracteres
+
+1 - IGNORECASE (ignora se é letra maiúscula ou minuscula flags = re.IGNORECASE ou re.I
